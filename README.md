@@ -1,6 +1,8 @@
 ## Hello! 👋
 
-### My name is Long Pham and I am a cybersecurity analyst seeking an entry-level cybersecurity position. I possess hands-on experience in security engineering, vulnerability assessment, and digital forensics. I always strive to expand and apply my technical skills to solve real-world problems. 
+### My name is Long Pham, and I'm a cybersecurity analyst with experience in vulnerability management, penetration testing, and security hardening. My favorite cybersecurity tools are Metasploit, Nessus, and Wireshark, but I'm continuing to learn new tools and skills. I always strive to expand and apply my technical skills to solve real-world problems.
+
+### I'm looking for cybersecurity analyst and SOC analyst roles, including entry-level and new grad roles. I'm open to working in any industry, but I'm particularly interested in the defense industry.
 
 ---
 
